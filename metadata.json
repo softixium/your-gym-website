@@ -1,0 +1,6 @@
+{
+  "name": "YOUR GYM NAME — Strength & Performance Club",
+  "description": "High-end dark luxury strength, conditioning, and athletic recovery club website with interactive 3D equipment, GSAP scroll choreography, and centralized configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
